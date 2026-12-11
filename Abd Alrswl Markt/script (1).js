@@ -1,3 +1,9 @@
+import { db } from "./firebase.js";
+
+import {
+  collection,
+  getDocs
+} from "https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore.js";
 // اكتب هنا رقم واتساب الماركت بالصيغة الدولية، مثال: 2010XXXXXXXX
 const STORE_WHATSAPP = "";
 const DATA = {

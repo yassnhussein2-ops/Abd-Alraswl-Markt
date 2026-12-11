@@ -1,3 +1,9 @@
+import { db } from "./firebase.js";
+
+import {
+  collection,
+  getDocs
+} from "https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore.js";
 import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-app.js";
 import { getFirestore } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore.js";
 import { getAuth } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-auth.js";

@@ -62,3 +62,17 @@ $("copy").onclick = () => {
   try { navigator.clipboard.writeText($("out").value).then(() => $("msg").textContent = "الطلب اتنسخ.", fail); } catch { fail(); }
 };
 draw();
+async function loadProducts() {
+  try {
+    const querySnapshot = await getDocs(collection(db, "products"));
+
+    querySnapshot.forEach((doc) => {
+      console.log(doc.id, doc.data());
+    });
+
+  } catch (error) {
+    console.error("خطأ في تحميل المنتجات:", error);
+  }
+}
+
+loadProducts();

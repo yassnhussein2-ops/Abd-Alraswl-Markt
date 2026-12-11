@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ماركت عبد الرسول</title>
+<meta name="claude:search" content="موقع ماركت عبد الرسول: أصناف التلاجة والرف والمجمدات والأعلاف، مع سلة وطلب دليفري. Arabic grocery store catalogue with a delivery order form.">
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>ماركت عبد الرسول</h1><p>اختار طلباتك وإحنا نوصلها لحد البيت</p></header>
+<div class="awning"></div>
+<nav><div><a href="#fridge">التلاجة</a><a href="#shelf">الرف</a><a href="#frozen">المجمدات</a><a href="#feed">الأعلاف</a><a href="#delivery">الدليفري</a></div></nav>
+<main class="wrap">
+<section id="fridge"><h2>التلاجة</h2><h3>المشروبات</h3><div class="grid" data-g="drinks"></div><h3>الألبان</h3><div class="grid" data-g="dairy"></div></section>
+<section id="shelf"><h2>الرف</h2><h3>البقالة</h3><div class="grid" data-g="grocery"></div><h3>البقوليات الفلت</h3><div class="grid" data-g="legumes"></div></section>
+<section id="frozen"><h2>المجمدات</h2><div class="soon">أصناف المجمدات هتنزل قريب</div></section>
+<section id="feed"><h2>الأعلاف</h2><div class="soon">أصناف الأعلاف هتنزل قريب</div></section>
+<section id="delivery"><h2>الدليفري</h2>
+<form id="form">
+<strong>طلبك</strong>
+<ul id="cart"></ul>
+<label>الاسم<input id="name" required></label>
+<label>رقم الموبايل<input id="phone" type="tel" inputmode="tel" required></label>
+<label>العنوان بالتفصيل<textarea id="addr" rows="2" required></textarea></label>
+<label>ملاحظات (اختياري)<textarea id="note" rows="2"></textarea></label>
+<small>الأسعار وخدمة التوصيل بيتأكدوا معاك قبل الإرسال للبيت.</small>
+<button class="main">جهّز الطلب</button>
+<p id="msg" role="status"></p>
+<div id="result" hidden>
+<textarea id="out" rows="9" readonly></textarea>
+<button type="button" class="main" id="copy">انسخ الطلب</button>
+<a class="main" id="wa" target="_blank" rel="noopener" hidden>ابعت على واتساب</a>
+<p id="hint">انسخ الطلب وابعته للماركت.</p>
+</div>
+</form></section>
+</main>
+<a class="bar" href="#delivery" id="bar">السلة فاضية</a>
+<script src="script.js"></script>
+</body>
+</html>
+
